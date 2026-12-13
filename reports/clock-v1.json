@@ -1,0 +1,914 @@
+{
+  "schema": "five-arts/clock-v1",
+  "seed": 20261212,
+  "n": 305,
+  "profiles": 118,
+  "profile_sizes": {
+    "1": 61,
+    "2": 22,
+    "3": 14,
+    "4": 1,
+    "5": 4,
+    "6": 3,
+    "7": 3,
+    "8": 4,
+    "9": 1,
+    "10": 2,
+    "11": 2,
+    "12": 1
+  },
+  "original_split": {
+    "test": 252,
+    "dev": 53
+  },
+  "original_shared_profiles": 28,
+  "original_people_in_shared_profiles": 159,
+  "new_shared_profiles": 0,
+  "records_checked": 14,
+  "records_outstanding": 291,
+  "precision": {
+    "whole_hour": 220,
+    "half_hour": 57,
+    "other_minute": 28
+  },
+  "civil_differs": 68,
+  "solar_differs": 25,
+  "quarter_sensitive": 92,
+  "sensitive_to_either": 92,
+  "baseline": {
+    "full_all": {
+      "overall": {
+        "n": 305,
+        "groups": 118,
+        "valid": 305,
+        "status": {
+          "answered": 305
+        },
+        "coverage": 1.0,
+        "exact": 17,
+        "exact_all": 0.055738,
+        "exact_answered": 0.055738,
+        "mae_years": 8.12459,
+        "median_ae_years": 6,
+        "mean_signed_error_years": -0.636066,
+        "groups_with_answer": 118,
+        "macro_group_mae_years": 8.24576,
+        "macro_group_coverage": 1.0,
+        "event_counts": {
+          "completed_age_at_death": 205,
+          "election_academie_francaise": 27,
+          "first_elected_lower_house_term_start": 44,
+          "first_olympic_athletics_start_for_france": 29
+        }
+      },
+      "by_event": {
+        "completed_age_at_death": {
+          "n": 205,
+          "groups": 49,
+          "valid": 205,
+          "status": {
+            "answered": 205
+          },
+          "coverage": 1.0,
+          "exact": 8,
+          "exact_all": 0.039024,
+          "exact_answered": 0.039024,
+          "mae_years": 8.736585,
+          "median_ae_years": 8,
+          "mean_signed_error_years": 0.717073,
+          "groups_with_answer": 49,
+          "macro_group_mae_years": 9.121082,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "completed_age_at_death": 205
+          }
+        },
+        "election_academie_francaise": {
+          "n": 27,
+          "groups": 23,
+          "valid": 27,
+          "status": {
+            "answered": 27
+          },
+          "coverage": 1.0,
+          "exact": 0,
+          "exact_all": 0.0,
+          "exact_answered": 0.0,
+          "mae_years": 10.259259,
+          "median_ae_years": 11,
+          "mean_signed_error_years": 0.185185,
+          "groups_with_answer": 23,
+          "macro_group_mae_years": 10.478261,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "election_academie_francaise": 27
+          }
+        },
+        "first_elected_lower_house_term_start": {
+          "n": 44,
+          "groups": 25,
+          "valid": 44,
+          "status": {
+            "answered": 44
+          },
+          "coverage": 1.0,
+          "exact": 4,
+          "exact_all": 0.090909,
+          "exact_answered": 0.090909,
+          "mae_years": 7.431818,
+          "median_ae_years": 4.0,
+          "mean_signed_error_years": -6.840909,
+          "groups_with_answer": 25,
+          "macro_group_mae_years": 9.002667,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "first_elected_lower_house_term_start": 44
+          }
+        },
+        "first_olympic_athletics_start_for_france": {
+          "n": 29,
+          "groups": 21,
+          "valid": 29,
+          "status": {
+            "answered": 29
+          },
+          "coverage": 1.0,
+          "exact": 5,
+          "exact_all": 0.172414,
+          "exact_answered": 0.172414,
+          "mae_years": 2.862069,
+          "median_ae_years": 2,
+          "mean_signed_error_years": -1.551724,
+          "groups_with_answer": 21,
+          "macro_group_mae_years": 2.857143,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "first_olympic_athletics_start_for_france": 29
+          }
+        }
+      }
+    },
+    "full_dev": {
+      "overall": {
+        "n": 72,
+        "groups": 25,
+        "valid": 72,
+        "status": {
+          "answered": 72
+        },
+        "coverage": 1.0,
+        "exact": 3,
+        "exact_all": 0.041667,
+        "exact_answered": 0.041667,
+        "mae_years": 7.75,
+        "median_ae_years": 6.5,
+        "mean_signed_error_years": -0.166667,
+        "groups_with_answer": 25,
+        "macro_group_mae_years": 6.981255,
+        "macro_group_coverage": 1.0,
+        "event_counts": {
+          "completed_age_at_death": 59,
+          "election_academie_francaise": 4,
+          "first_elected_lower_house_term_start": 4,
+          "first_olympic_athletics_start_for_france": 5
+        }
+      },
+      "by_event": {
+        "completed_age_at_death": {
+          "n": 59,
+          "groups": 15,
+          "valid": 59,
+          "status": {
+            "answered": 59
+          },
+          "coverage": 1.0,
+          "exact": 1,
+          "exact_all": 0.016949,
+          "exact_answered": 0.016949,
+          "mae_years": 8.542373,
+          "median_ae_years": 8,
+          "mean_signed_error_years": -0.20339,
+          "groups_with_answer": 15,
+          "macro_group_mae_years": 8.168759,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "completed_age_at_death": 59
+          }
+        },
+        "election_academie_francaise": {
+          "n": 4,
+          "groups": 4,
+          "valid": 4,
+          "status": {
+            "answered": 4
+          },
+          "coverage": 1.0,
+          "exact": 0,
+          "exact_all": 0.0,
+          "exact_answered": 0.0,
+          "mae_years": 9.25,
+          "median_ae_years": 10.0,
+          "mean_signed_error_years": 1.75,
+          "groups_with_answer": 4,
+          "macro_group_mae_years": 9.25,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "election_academie_francaise": 4
+          }
+        },
+        "first_elected_lower_house_term_start": {
+          "n": 4,
+          "groups": 2,
+          "valid": 4,
+          "status": {
+            "answered": 4
+          },
+          "coverage": 1.0,
+          "exact": 0,
+          "exact_all": 0.0,
+          "exact_answered": 0.0,
+          "mae_years": 1.75,
+          "median_ae_years": 1.0,
+          "mean_signed_error_years": -1.75,
+          "groups_with_answer": 2,
+          "macro_group_mae_years": 2.5,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "first_elected_lower_house_term_start": 4
+          }
+        },
+        "first_olympic_athletics_start_for_france": {
+          "n": 5,
+          "groups": 4,
+          "valid": 5,
+          "status": {
+            "answered": 5
+          },
+          "coverage": 1.0,
+          "exact": 2,
+          "exact_all": 0.4,
+          "exact_answered": 0.4,
+          "mae_years": 2.0,
+          "median_ae_years": 2,
+          "mean_signed_error_years": 0.0,
+          "groups_with_answer": 4,
+          "macro_group_mae_years": 2.5,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "first_olympic_athletics_start_for_france": 5
+          }
+        }
+      }
+    },
+    "full_test": {
+      "overall": {
+        "n": 233,
+        "groups": 93,
+        "valid": 233,
+        "status": {
+          "answered": 233
+        },
+        "coverage": 1.0,
+        "exact": 14,
+        "exact_all": 0.060086,
+        "exact_answered": 0.060086,
+        "mae_years": 8.240343,
+        "median_ae_years": 6,
+        "mean_signed_error_years": -0.781116,
+        "groups_with_answer": 93,
+        "macro_group_mae_years": 8.585681,
+        "macro_group_coverage": 1.0,
+        "event_counts": {
+          "completed_age_at_death": 146,
+          "election_academie_francaise": 23,
+          "first_elected_lower_house_term_start": 40,
+          "first_olympic_athletics_start_for_france": 24
+        }
+      },
+      "by_event": {
+        "completed_age_at_death": {
+          "n": 146,
+          "groups": 34,
+          "valid": 146,
+          "status": {
+            "answered": 146
+          },
+          "coverage": 1.0,
+          "exact": 7,
+          "exact_all": 0.047945,
+          "exact_answered": 0.047945,
+          "mae_years": 8.815068,
+          "median_ae_years": 8.0,
+          "mean_signed_error_years": 1.089041,
+          "groups_with_answer": 34,
+          "macro_group_mae_years": 9.541224,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "completed_age_at_death": 146
+          }
+        },
+        "election_academie_francaise": {
+          "n": 23,
+          "groups": 19,
+          "valid": 23,
+          "status": {
+            "answered": 23
+          },
+          "coverage": 1.0,
+          "exact": 0,
+          "exact_all": 0.0,
+          "exact_answered": 0.0,
+          "mae_years": 10.434783,
+          "median_ae_years": 11,
+          "mean_signed_error_years": -0.086957,
+          "groups_with_answer": 19,
+          "macro_group_mae_years": 10.736842,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "election_academie_francaise": 23
+          }
+        },
+        "first_elected_lower_house_term_start": {
+          "n": 40,
+          "groups": 23,
+          "valid": 40,
+          "status": {
+            "answered": 40
+          },
+          "coverage": 1.0,
+          "exact": 4,
+          "exact_all": 0.1,
+          "exact_answered": 0.1,
+          "mae_years": 8.0,
+          "median_ae_years": 4.5,
+          "mean_signed_error_years": -7.35,
+          "groups_with_answer": 23,
+          "macro_group_mae_years": 9.568116,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "first_elected_lower_house_term_start": 40
+          }
+        },
+        "first_olympic_athletics_start_for_france": {
+          "n": 24,
+          "groups": 17,
+          "valid": 24,
+          "status": {
+            "answered": 24
+          },
+          "coverage": 1.0,
+          "exact": 3,
+          "exact_all": 0.125,
+          "exact_answered": 0.125,
+          "mae_years": 3.041667,
+          "median_ae_years": 2.5,
+          "mean_signed_error_years": -1.875,
+          "groups_with_answer": 17,
+          "macro_group_mae_years": 2.941176,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "first_olympic_athletics_start_for_france": 24
+          }
+        }
+      }
+    },
+    "unique_all": {
+      "overall": {
+        "n": 118,
+        "groups": 118,
+        "valid": 118,
+        "status": {
+          "answered": 118
+        },
+        "coverage": 1.0,
+        "exact": 5,
+        "exact_all": 0.042373,
+        "exact_answered": 0.042373,
+        "mae_years": 8.322034,
+        "median_ae_years": 6.0,
+        "mean_signed_error_years": -2.067797,
+        "groups_with_answer": 118,
+        "macro_group_mae_years": 8.322034,
+        "macro_group_coverage": 1.0,
+        "event_counts": {
+          "completed_age_at_death": 49,
+          "election_academie_francaise": 23,
+          "first_elected_lower_house_term_start": 25,
+          "first_olympic_athletics_start_for_france": 21
+        }
+      },
+      "by_event": {
+        "completed_age_at_death": {
+          "n": 49,
+          "groups": 49,
+          "valid": 49,
+          "status": {
+            "answered": 49
+          },
+          "coverage": 1.0,
+          "exact": 2,
+          "exact_all": 0.040816,
+          "exact_answered": 0.040816,
+          "mae_years": 8.938776,
+          "median_ae_years": 9,
+          "mean_signed_error_years": -0.285714,
+          "groups_with_answer": 49,
+          "macro_group_mae_years": 8.938776,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "completed_age_at_death": 49
+          }
+        },
+        "election_academie_francaise": {
+          "n": 23,
+          "groups": 23,
+          "valid": 23,
+          "status": {
+            "answered": 23
+          },
+          "coverage": 1.0,
+          "exact": 0,
+          "exact_all": 0.0,
+          "exact_answered": 0.0,
+          "mae_years": 10.869565,
+          "median_ae_years": 11,
+          "mean_signed_error_years": 1.130435,
+          "groups_with_answer": 23,
+          "macro_group_mae_years": 10.869565,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "election_academie_francaise": 23
+          }
+        },
+        "first_elected_lower_house_term_start": {
+          "n": 25,
+          "groups": 25,
+          "valid": 25,
+          "status": {
+            "answered": 25
+          },
+          "coverage": 1.0,
+          "exact": 1,
+          "exact_all": 0.04,
+          "exact_answered": 0.04,
+          "mae_years": 9.48,
+          "median_ae_years": 5,
+          "mean_signed_error_years": -9.24,
+          "groups_with_answer": 25,
+          "macro_group_mae_years": 9.48,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "first_elected_lower_house_term_start": 25
+          }
+        },
+        "first_olympic_athletics_start_for_france": {
+          "n": 21,
+          "groups": 21,
+          "valid": 21,
+          "status": {
+            "answered": 21
+          },
+          "coverage": 1.0,
+          "exact": 2,
+          "exact_all": 0.095238,
+          "exact_answered": 0.095238,
+          "mae_years": 2.714286,
+          "median_ae_years": 2,
+          "mean_signed_error_years": -1.190476,
+          "groups_with_answer": 21,
+          "macro_group_mae_years": 2.714286,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "first_olympic_athletics_start_for_france": 21
+          }
+        }
+      }
+    },
+    "unique_dev": {
+      "overall": {
+        "n": 25,
+        "groups": 25,
+        "valid": 25,
+        "status": {
+          "answered": 25
+        },
+        "coverage": 1.0,
+        "exact": 2,
+        "exact_all": 0.08,
+        "exact_answered": 0.08,
+        "mae_years": 7.36,
+        "median_ae_years": 5,
+        "mean_signed_error_years": -0.24,
+        "groups_with_answer": 25,
+        "macro_group_mae_years": 7.36,
+        "macro_group_coverage": 1.0,
+        "event_counts": {
+          "completed_age_at_death": 15,
+          "election_academie_francaise": 4,
+          "first_elected_lower_house_term_start": 2,
+          "first_olympic_athletics_start_for_france": 4
+        }
+      },
+      "by_event": {
+        "completed_age_at_death": {
+          "n": 15,
+          "groups": 15,
+          "valid": 15,
+          "status": {
+            "answered": 15
+          },
+          "coverage": 1.0,
+          "exact": 1,
+          "exact_all": 0.066667,
+          "exact_answered": 0.066667,
+          "mae_years": 8.8,
+          "median_ae_years": 9,
+          "mean_signed_error_years": -0.533333,
+          "groups_with_answer": 15,
+          "macro_group_mae_years": 8.8,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "completed_age_at_death": 15
+          }
+        },
+        "election_academie_francaise": {
+          "n": 4,
+          "groups": 4,
+          "valid": 4,
+          "status": {
+            "answered": 4
+          },
+          "coverage": 1.0,
+          "exact": 0,
+          "exact_all": 0.0,
+          "exact_answered": 0.0,
+          "mae_years": 9.25,
+          "median_ae_years": 10.0,
+          "mean_signed_error_years": 1.75,
+          "groups_with_answer": 4,
+          "macro_group_mae_years": 9.25,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "election_academie_francaise": 4
+          }
+        },
+        "first_elected_lower_house_term_start": {
+          "n": 2,
+          "groups": 2,
+          "valid": 2,
+          "status": {
+            "answered": 2
+          },
+          "coverage": 1.0,
+          "exact": 0,
+          "exact_all": 0.0,
+          "exact_answered": 0.0,
+          "mae_years": 2.5,
+          "median_ae_years": 2.5,
+          "mean_signed_error_years": -2.5,
+          "groups_with_answer": 2,
+          "macro_group_mae_years": 2.5,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "first_elected_lower_house_term_start": 2
+          }
+        },
+        "first_olympic_athletics_start_for_france": {
+          "n": 4,
+          "groups": 4,
+          "valid": 4,
+          "status": {
+            "answered": 4
+          },
+          "coverage": 1.0,
+          "exact": 1,
+          "exact_all": 0.25,
+          "exact_answered": 0.25,
+          "mae_years": 2.5,
+          "median_ae_years": 2.5,
+          "mean_signed_error_years": 0.0,
+          "groups_with_answer": 4,
+          "macro_group_mae_years": 2.5,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "first_olympic_athletics_start_for_france": 4
+          }
+        }
+      }
+    },
+    "unique_test": {
+      "overall": {
+        "n": 93,
+        "groups": 93,
+        "valid": 93,
+        "status": {
+          "answered": 93
+        },
+        "coverage": 1.0,
+        "exact": 3,
+        "exact_all": 0.032258,
+        "exact_answered": 0.032258,
+        "mae_years": 8.580645,
+        "median_ae_years": 7,
+        "mean_signed_error_years": -2.55914,
+        "groups_with_answer": 93,
+        "macro_group_mae_years": 8.580645,
+        "macro_group_coverage": 1.0,
+        "event_counts": {
+          "completed_age_at_death": 34,
+          "election_academie_francaise": 19,
+          "first_elected_lower_house_term_start": 23,
+          "first_olympic_athletics_start_for_france": 17
+        }
+      },
+      "by_event": {
+        "completed_age_at_death": {
+          "n": 34,
+          "groups": 34,
+          "valid": 34,
+          "status": {
+            "answered": 34
+          },
+          "coverage": 1.0,
+          "exact": 1,
+          "exact_all": 0.029412,
+          "exact_answered": 0.029412,
+          "mae_years": 9.0,
+          "median_ae_years": 8.5,
+          "mean_signed_error_years": -0.176471,
+          "groups_with_answer": 34,
+          "macro_group_mae_years": 9.0,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "completed_age_at_death": 34
+          }
+        },
+        "election_academie_francaise": {
+          "n": 19,
+          "groups": 19,
+          "valid": 19,
+          "status": {
+            "answered": 19
+          },
+          "coverage": 1.0,
+          "exact": 0,
+          "exact_all": 0.0,
+          "exact_answered": 0.0,
+          "mae_years": 11.210526,
+          "median_ae_years": 11,
+          "mean_signed_error_years": 1.0,
+          "groups_with_answer": 19,
+          "macro_group_mae_years": 11.210526,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "election_academie_francaise": 19
+          }
+        },
+        "first_elected_lower_house_term_start": {
+          "n": 23,
+          "groups": 23,
+          "valid": 23,
+          "status": {
+            "answered": 23
+          },
+          "coverage": 1.0,
+          "exact": 1,
+          "exact_all": 0.043478,
+          "exact_answered": 0.043478,
+          "mae_years": 10.086957,
+          "median_ae_years": 5,
+          "mean_signed_error_years": -9.826087,
+          "groups_with_answer": 23,
+          "macro_group_mae_years": 10.086957,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "first_elected_lower_house_term_start": 23
+          }
+        },
+        "first_olympic_athletics_start_for_france": {
+          "n": 17,
+          "groups": 17,
+          "valid": 17,
+          "status": {
+            "answered": 17
+          },
+          "coverage": 1.0,
+          "exact": 1,
+          "exact_all": 0.058824,
+          "exact_answered": 0.058824,
+          "mae_years": 2.764706,
+          "median_ae_years": 2,
+          "mean_signed_error_years": -1.470588,
+          "groups_with_answer": 17,
+          "macro_group_mae_years": 2.764706,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "first_olympic_athletics_start_for_france": 17
+          }
+        }
+      }
+    },
+    "stable_full_all": {
+      "overall": {
+        "n": 213,
+        "groups": 93,
+        "valid": 213,
+        "status": {
+          "answered": 213
+        },
+        "coverage": 1.0,
+        "exact": 12,
+        "exact_all": 0.056338,
+        "exact_answered": 0.056338,
+        "mae_years": 8.267606,
+        "median_ae_years": 6,
+        "mean_signed_error_years": -0.671362,
+        "groups_with_answer": 93,
+        "macro_group_mae_years": 8.125794,
+        "macro_group_coverage": 1.0,
+        "event_counts": {
+          "completed_age_at_death": 145,
+          "election_academie_francaise": 15,
+          "first_elected_lower_house_term_start": 31,
+          "first_olympic_athletics_start_for_france": 22
+        }
+      },
+      "by_event": {
+        "completed_age_at_death": {
+          "n": 145,
+          "groups": 44,
+          "valid": 145,
+          "status": {
+            "answered": 145
+          },
+          "coverage": 1.0,
+          "exact": 4,
+          "exact_all": 0.027586,
+          "exact_answered": 0.027586,
+          "mae_years": 9.144828,
+          "median_ae_years": 8,
+          "mean_signed_error_years": 1.075862,
+          "groups_with_answer": 44,
+          "macro_group_mae_years": 9.275731,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "completed_age_at_death": 145
+          }
+        },
+        "election_academie_francaise": {
+          "n": 15,
+          "groups": 15,
+          "valid": 15,
+          "status": {
+            "answered": 15
+          },
+          "coverage": 1.0,
+          "exact": 0,
+          "exact_all": 0.0,
+          "exact_answered": 0.0,
+          "mae_years": 10.466667,
+          "median_ae_years": 11,
+          "mean_signed_error_years": -4.6,
+          "groups_with_answer": 15,
+          "macro_group_mae_years": 10.466667,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "election_academie_francaise": 15
+          }
+        },
+        "first_elected_lower_house_term_start": {
+          "n": 31,
+          "groups": 18,
+          "valid": 31,
+          "status": {
+            "answered": 31
+          },
+          "coverage": 1.0,
+          "exact": 4,
+          "exact_all": 0.129032,
+          "exact_answered": 0.129032,
+          "mae_years": 7.258065,
+          "median_ae_years": 4,
+          "mean_signed_error_years": -6.741935,
+          "groups_with_answer": 18,
+          "macro_group_mae_years": 8.142593,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "first_elected_lower_house_term_start": 31
+          }
+        },
+        "first_olympic_athletics_start_for_france": {
+          "n": 22,
+          "groups": 16,
+          "valid": 22,
+          "status": {
+            "answered": 22
+          },
+          "coverage": 1.0,
+          "exact": 4,
+          "exact_all": 0.181818,
+          "exact_answered": 0.181818,
+          "mae_years": 2.409091,
+          "median_ae_years": 2.0,
+          "mean_signed_error_years": -0.954545,
+          "groups_with_answer": 16,
+          "macro_group_mae_years": 2.75,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "first_olympic_athletics_start_for_france": 22
+          }
+        }
+      }
+    },
+    "verified_full_all": {
+      "overall": {
+        "n": 14,
+        "groups": 12,
+        "valid": 14,
+        "status": {
+          "answered": 14
+        },
+        "coverage": 1.0,
+        "exact": 0,
+        "exact_all": 0.0,
+        "exact_answered": 0.0,
+        "mae_years": 10.714286,
+        "median_ae_years": 10.5,
+        "mean_signed_error_years": -5.0,
+        "groups_with_answer": 12,
+        "macro_group_mae_years": 10.458333,
+        "macro_group_coverage": 1.0,
+        "event_counts": {
+          "completed_age_at_death": 3,
+          "election_academie_francaise": 6,
+          "first_elected_lower_house_term_start": 5
+        }
+      },
+      "by_event": {
+        "completed_age_at_death": {
+          "n": 3,
+          "groups": 3,
+          "valid": 3,
+          "status": {
+            "answered": 3
+          },
+          "coverage": 1.0,
+          "exact": 0,
+          "exact_all": 0.0,
+          "exact_answered": 0.0,
+          "mae_years": 7.0,
+          "median_ae_years": 10,
+          "mean_signed_error_years": 6.333333,
+          "groups_with_answer": 3,
+          "macro_group_mae_years": 7.0,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "completed_age_at_death": 3
+          }
+        },
+        "election_academie_francaise": {
+          "n": 6,
+          "groups": 5,
+          "valid": 6,
+          "status": {
+            "answered": 6
+          },
+          "coverage": 1.0,
+          "exact": 0,
+          "exact_all": 0.0,
+          "exact_answered": 0.0,
+          "mae_years": 10.166667,
+          "median_ae_years": 10.5,
+          "mean_signed_error_years": -4.5,
+          "groups_with_answer": 5,
+          "macro_group_mae_years": 10.5,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "election_academie_francaise": 6
+          }
+        },
+        "first_elected_lower_house_term_start": {
+          "n": 5,
+          "groups": 4,
+          "valid": 5,
+          "status": {
+            "answered": 5
+          },
+          "coverage": 1.0,
+          "exact": 0,
+          "exact_all": 0.0,
+          "exact_answered": 0.0,
+          "mae_years": 13.6,
+          "median_ae_years": 16,
+          "mean_signed_error_years": -12.4,
+          "groups_with_answer": 4,
+          "macro_group_mae_years": 13.0,
+          "macro_group_coverage": 1.0,
+          "event_counts": {
+            "first_elected_lower_house_term_start": 5
+          }
+        }
+      }
+    }
+  }
+}

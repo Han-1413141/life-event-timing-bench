@@ -1,0 +1,26 @@
+{
+  "schema": "five-arts/clock-v1",
+  "seed": 20261212,
+  "records": 305,
+  "upstream_revision": "6e5eb41548114fb38d78b79c4622a0162e049d99",
+  "upstream_sha256_lf": {
+    "participant/no_chart/questions.jsonl": "9f53ffeac9ac34130aa2f09862dffb362aff06ee23e84d6b1d8711690978f96b",
+    "participant/bazi/questions.jsonl": "fe92ba1a662231db4bf614a3c6b90193646b37496a746adb93c1b8680dc11532",
+    "private/time-audit.jsonl": "4a5e6f1c58744072f52118ed9dca914ddc662aac23a604999b0f7456356a84db",
+    "raw/archive-and-other-sources/originals/archive-research-key-v1.1.jsonl": "82f07a00df1adfefddd04d2ee6aff5942c6d461409967e3f2020d72ad8f78e37",
+    "atlas/no-clock-answers.jsonl": "595dc2490f199654a026adba6b1319dde18065384741f97c2e2e2e2d0e45c623",
+    "birth-registers/records.json": "3fa4ea3f9e13a9af0621954bf225b8fb8895023622052a3a54c78ee6ca63a19d"
+  },
+  "components_sha256_lf": {
+    "forms.jsonl": "4111053d3bdfd8182c2f3664669f142a211b92ee1aa462acdce7f81775028512",
+    "reference.jsonl": "14a72c79c9030748b071720811d9c6e8ab94a832bdc97c817b58f5263f9778a0",
+    "paris-5.json": "3fa4ea3f9e13a9af0621954bf225b8fb8895023622052a3a54c78ee6ca63a19d",
+    "paris-14.json": "7c19d7d02c0ad4b27310bcd06210d329dbc76176b3a674c3000b73d1e9211bbe"
+  },
+  "events": {
+    "completed_age_at_death": 205,
+    "first_elected_lower_house_term_start": 44,
+    "election_academie_francaise": 27,
+    "first_olympic_athletics_start_for_france": 29
+  }
+}
