@@ -372,7 +372,7 @@ def run(args):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="五术基准集 · 出生时辰与档案周岁对照")
+    parser = argparse.ArgumentParser(description="命理 AI 基准集 · 比较有无出生时辰时的年龄预测误差")
     subs = parser.add_subparsers(dest="command", required=True)
     for name in ("inventory", "paper", "baseline", "score", "compare"):
         cmd = subs.add_parser(name)
