@@ -1,43 +1,31 @@
-# 命理 AI 基准集 · 人生大事发生在几岁？
+# 命理 AI 基准集 · 人生大事发生在哪一年？
 
-一位男性出生于 1937 年。他第一次代表法国参加夏季奥运会田径比赛时，满了多少岁？
+给 AI 一张命盘和几个候选年份，它能选出当事人结婚、迁居或生育的那一年吗？
 
-这道题在三份试卷里各出现一次。一份只给出生年份和性别，一份加上出生时辰「申时」，一份给出出生时柱「戊申」。同一个模型分三次独立作答，每次只填一个整数。
+这份试卷从[全种类 AI 命理基准集](https://github.com/Han-1413141/mingli-paired-bench)的 94 道主卷题里选出 **26 道时间判断题，涉及 15 个命例**。原题都写明了出生时辰。模型每次回答一个问题，八字、紫微斗数各做一遍。用当届比赛公布的答案判分。
 
-**加上出生时辰，AI 的估计会更接近真实年龄吗？** 这套基准用 305 人的生平记录来比较三种输入下的预测误差。
+## 一道真题
 
-<details>
-<summary>看这道开发题的答案和计分方法</summary>
+2011 年比赛的 Q012 问一位 1972 年出生的男性在哪一年结婚。除了命盘，模型还能看到候选年份和当年的周岁范围。
 
-档案所载的年龄是 **19 岁**。答 22 岁就差 3 岁，答 20 岁就差 1 岁。把每道题相差的岁数取平均，就得到整份卷的平均绝对误差。
+| 公历年份 | 1992 | 1995 | 1996 | 1997 | 1999 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 当年可能的周岁 | 19–20 | 22–23 | 23–24 | 24–25 | 26–27 |
 
-题号 `ARCH11-0043`，可查[原题](data/clock/forms.jsonl)和[答案记录](data/clock/reference.jsonl)。
+出卷后打开 `bazi/packets/Q012.json` 或 `ziwei/packets/Q012.json` 就能看到完整输入。这里举例的年份按时间排列，正式试卷会均衡调整选项顺序。
 
-</details>
+## 自己试跑
 
-## 先试一套题
+在本仓库运行 `python bench.py list` 可离线查看各届题量。[题号与版本清单](data/timing.json)只有索引，不附个人出生档案。完整题文和命盘从固定版本的原赛事资料在本地重建。
 
-下载仓库后，在根目录用 Python 3.11 或更高版本运行。两条命令都能离线使用。
+在本仓库的上一级目录下载[主项目](https://github.com/Han-1413141/mingli-paired-bench)，将两个仓库放在一起。先按[主项目的安装说明](https://github.com/Han-1413141/mingli-paired-bench/blob/main/docs/quickstart.md)装好 Python 和 Node.js 依赖，完成 `mingli_paired.build` 那一步。然后回到本仓库运行以下命令。
 
-```sh
-python -X utf8 bench.py paper local/test
-python -X utf8 bench.py baseline
+```shell
+python bench.py prepare --root ../mingli-local/work --node-dir ../mingli-paired-bench --out local/timing
+python bench.py check local/timing/bazi
+python bench.py check local/timing/ziwei
 ```
 
-第一条命令在 `local/test` 下生成三份各 93 题的试卷。只把每行的 `input` 发给模型，每题开一个新会话。第二条命令显示统计程序的成绩。它用另外 128 人的记录，按事件类型、性别和出生年代选取年龄中位数。
+如果已在主项目用 `--paper timing` 生成过试卷，可直接检查和评分。每次只把一个题目文件交给模型。两份卷的文件名相同，但各自有独立的答卷编号。
 
-目前公开的对照成绩来自这个程序。在 93 题上，它**平均差 8.58 岁，恰好答对 3 题**。要知道出生时辰有没有帮助，请比较同一模型在同一批题上的误差，并一起报告各组答了多少题。
-
-[如何提交答案和比较三份卷](docs/clock.md#先在本机试一次) · [查看各类事件的误差](reports/clock-v1.json)
-
-## 为什么 305 人只出 93 道测试题？
-
-资料里有 44 人首次就任法国众议员、27 人当选法兰西学术院院士、29 人首次代表法国参加奥运田径比赛。另有 205 人已经活到 40 岁，题目问他们去世时的年龄。
-
-只看出生年份、性别和所问事件，305 人对应 **118 种不同题面**。默认每种取一人，25 题用来调试，93 题用来测试。想研究同一道题为什么会对应不同答案，也可以使用全体 305 人的版本。
-
-## 数据从哪里来
-
-出生资料来自 Open Gauquelin Data，人生事件取自[命理同题测评的档案卷](https://github.com/Han-1413141/mingli-paired-bench)。本卷只改变出生时辰信息。题目和答案都已公开，适合复现实验。
-
-[出生登记原页核对记录，巴黎 14 份、里昂 2 份](docs/registers.md) · [数据来源、许可与换算方法](docs/clock.md#原始资料和重建) · [测评规范](docs/evaluation.md) · [五术 AI 基准集总目录](https://github.com/Han-1413141/five-arts-bench)
+[答卷格式与评分](docs/evaluation.md) · [选题依据](docs/clock.md) · [五术 AI 基准集总目录](https://github.com/Han-1413141/five-arts-bench)
