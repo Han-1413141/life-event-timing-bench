@@ -98,6 +98,7 @@ class VerifyTest(unittest.TestCase):
         result = subprocess.run([sys.executable, "-I", "-S", str(bench.HERE / "bench.py"), "check", str(self.folder)],
                                 capture_output=True)
         self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("定年专项核对通过", result.stdout.decode("utf-8"))
         self.assertIn(signature.encode(), result.stdout)
 
     def test_rehashed_empty_or_malformed_questions(self):

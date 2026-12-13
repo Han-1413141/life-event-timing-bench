@@ -5,6 +5,7 @@ import hashlib
 import json
 from pathlib import Path
 import re
+import sys
 
 HERE = Path(__file__).resolve().parent
 BRANCHES = "子丑寅卯辰巳午未申酉戌亥"
@@ -274,4 +275,7 @@ def main():
 
 
 if __name__ == "__main__":
+    # Redirected Windows streams may otherwise use a code page without Chinese.
+    if sys.platform == "win32" and not sys.stdout.isatty():
+        sys.stdout.reconfigure(encoding="utf-8")
     main()
