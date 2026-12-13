@@ -21,10 +21,23 @@
 | ARCH11-0108 | 8N 154，第 1305 条 | [第 21/31 幅，右页上](https://archives.paris.fr/_recherche-images/show/434693/image/311814/20/full/full/0/default.jpg) | 19 时 30 分 | 16 时 15 分 | 2 |
 | ARCH11-0227 | V4E 945，第 874 条 | [第 27/31 幅，左页上](https://archives.paris.fr/_recherche-images/show/359633/image/236756/26/full/full/0/default.jpg) | 15 时 | 13 时 | 3 |
 
-[最先核对的 5 份](../data/clock/paris-5.json)和[后续 9 份、14 人总表](../data/clock/paris-14.json)列出馆藏号、影像位置、查阅日期、文件摘要和原文钟时。记录中的 `ARCH-0155` 已在上游档案关联出生证。其余 13 人在上游原始记录中为待核。上游等级按原版保留。305 人中尚有 291 人未在本项目核对出生登记原页。
+[最先核对的 5 份](../data/clock/paris-5.json)和[后续 9 份、14 人总表](../data/clock/paris-14.json)列出馆藏号、影像位置、查阅日期、文件摘要和原文钟时。记录中的 `ARCH-0155` 已在上游档案关联出生证。其余 13 人在上游原始记录中为待核。上游等级按原版保留。
 
 这一组是按出生地、年代和馆藏确定的，含 11 道职业事件题和 3 道寿命题，共 12 种基础题面。不能用这 14 人推算全库出生记录的差错率。档案钟时、地方平太阳时和真太阳时的区别见[时辰对照卷](clock.md)。
 
-## 影像与再利用
+## 里昂的两份补充记录
+
+把文书开头的时间当作出生时间，有时会连出生日期也读错。里昂第一区的第 97 号登记在 2 月 1 日下午 1 点半办理。正文写的是 “né hier à sept heures du soir”，即前一天晚上 7 点出生。另一个案例中，出生和登记都在同一天，钟面时间却相差 12 小时 30 分。
+
+| 题号 | 里昂市档案馆原页 | 出生钟时 | 登记钟时 | 跨日 |
+| --- | --- | --- | --- | --- |
+| ARCH-0143 | [第一区 2E/549，第 21 幅右下，第 97 号](https://recherches.archives-lyon.fr/ark:/18811/31rkwnfzv6b8/d70de539-7692-4f89-bf7c-6b9350d3b010) | 晚上 7 时 | 下午 1 时 30 分 | 次日登记 |
+| ARCH-0260 | [第三区 2E/1805，第 35 幅右上，第 1295 号](https://recherches.archives-lyon.fr/ark:/18811/sbd287rjwnzx/a5028f87-b21c-4ad3-a693-a915980f5b2d) | 凌晨 3 时 | 下午 3 时 30 分 | 当日登记 |
+
+这两人的原始钟时均与题库记录的小时一致。第二人的出生姓氏和后来的复姓不同，另据[法国国民议会人物档案](https://www2.assemblee-nationale.fr/sycomore/fiche/5049)核对。原件保存在 Archives municipales de Lyon。[馆藏号与影像校验值](../data/clock/lyon-2.json)供复查。
+
+加上巴黎的 14 人，本项目已核对 16 人的出生登记原页，另有 289 人待查。里昂两人原本就在 305 人卷内，题数和年龄答案均未改变。为便于复现，第一版程序中的 `--cohort verified` 仍专指当时已核对的巴黎 14 人。
+
+## 巴黎影像与再利用
 
 保存机构为 Archives de Paris，资料为 État civil de Paris, registres des naissances。影像及其他人员信息保留在档案馆。本项目给出独立核对的钟时与原页定位。参见馆方的[资料再利用说明](https://archives.paris.fr/archives-numerisees/reutilisation-des-informations-publiques)和[复制与传播说明](https://archives.paris.fr/informations-pratiques/reproduire-des-documents-darchives)。引用或转载原图时请核对相应条款。

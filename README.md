@@ -40,4 +40,4 @@ python -X utf8 bench.py baseline
 
 出生资料来自 Open Gauquelin Data，人生事件取自[命理同题测评的档案卷](https://github.com/Han-1413141/mingli-paired-bench)。本卷只改变出生时辰信息。题目和答案都已公开，适合复现实验。
 
-[出生登记核对记录](docs/registers.md) · [数据来源、许可与换算方法](docs/clock.md#原始资料和重建) · [测评规范](docs/evaluation.md) · [五术 AI 基准集总目录](https://github.com/Han-1413141/five-arts-bench)
+[出生登记原页核对记录，巴黎 14 份、里昂 2 份](docs/registers.md) · [数据来源、许可与换算方法](docs/clock.md#原始资料和重建) · [测评规范](docs/evaluation.md) · [五术 AI 基准集总目录](https://github.com/Han-1413141/five-arts-bench)

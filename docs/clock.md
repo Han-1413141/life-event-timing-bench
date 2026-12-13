@@ -64,7 +64,7 @@ python -X utf8 bench.py compare local/test no_clock local/base.jsonl pillar loca
 
 - 默认采用地方平太阳时，子初换日。换算须先核对历史时制和市镇位置。直接用原始民用钟面会有 68 人落在不同的时支。参考[时制与排盘](https://github.com/Han-1413141/mingli-paired-bench/blob/6e5eb41548114fb38d78b79c4622a0162e049d99/docs/archive-chinese.md)。
 - 原钟面有 220 个整点、57 个半点、28 个其他分钟。改为真太阳时会有 25 人更换时支。将钟时分别移动正负 15 分钟，92 人在两个端点的时支不同，包含上述 25 人。`--cohort stable --panel full --fold all` 选出两项检查中时支都稳定的 213 人。
-- 另有[14 份巴黎出生登记](registers.md)按原文精度读过原页。`--cohort verified --panel full --fold all` 只保留这 14 人。复核了钟面记载，不把只写小时的原文解释成精确到分钟。
+- 另有[14 份巴黎出生登记](registers.md)按原文精度读过原页。`--cohort verified --panel full --fold all` 只保留这 14 人。另有[里昂的两份补充记录](registers.md#里昂的两份补充记录)，不改变第一版分组。只写到小时的原文按小时核对。
 - `--domain career` 只取三类职业经历，`--domain lifespan` 只取寿命题。先按条件筛人，再在每组内选一人。子集与主卷重合，不能相加。
 
 ## 原始资料和重建

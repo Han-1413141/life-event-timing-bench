@@ -1,0 +1,39 @@
+{
+  "version": "lyon2-research-note",
+  "scope": "Supplement to the frozen Paris-14 evidence table. No test, scoring or cohort changes.",
+  "read_on": "2026-12-13",
+  "records": [
+    {
+      "item_id": "ARCH-0143",
+      "repository": "Archives municipales de Lyon",
+      "reference": "2E/549",
+      "district": 1,
+      "act": 97,
+      "frame": 21,
+      "position": "lower right",
+      "birth_hour": 19,
+      "birth_precision": "hour",
+      "registration_clock": "13:30",
+      "days_after_birth": 1,
+      "page": "https://recherches.archives-lyon.fr/ark:/18811/31rkwnfzv6b8/d70de539-7692-4f89-bf7c-6b9350d3b010",
+      "image": "https://recherches.archives-lyon.fr/images/d70de539-7692-4f89-bf7c-6b9350d3b010.jpg",
+      "scan_sha256": "daa3e087c43c5b2fc9bc547d9964cee2be416195fb6839df5bc4ac9b3a44d1a7"
+    },
+    {
+      "item_id": "ARCH-0260",
+      "repository": "Archives municipales de Lyon",
+      "reference": "2E/1805",
+      "district": 3,
+      "act": 1295,
+      "frame": 35,
+      "position": "upper right",
+      "birth_hour": 3,
+      "birth_precision": "hour",
+      "registration_clock": "15:30",
+      "days_after_birth": 0,
+      "page": "https://recherches.archives-lyon.fr/ark:/18811/sbd287rjwnzx/a5028f87-b21c-4ad3-a693-a915980f5b2d",
+      "image": "https://recherches.archives-lyon.fr/images/a5028f87-b21c-4ad3-a693-a915980f5b2d.jpg",
+      "scan_sha256": "9cc404b9344ff5eef35915945c0d99a3bcd2b5fd0b76b6ef6aea2076004048dd"
+    }
+  ]
+}
